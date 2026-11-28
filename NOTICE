@@ -1,0 +1,8 @@
+DSH Office
+Copyright 2026 Maoyu
+
+src/vendor/zip.js and src/vendor/xml.js are reused from the Apache-2.0
+DS Bot Office implementation through dsh-office-spike (2026-11-14).
+The original files remain attributed in their source headers. No third-party
+spreadsheet editing or formula engine is embedded; the formula evaluator,
+workbook editor, command history and user interface are developed here.
